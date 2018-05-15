@@ -38,7 +38,7 @@ bash scripts/pack.sh
 
 ### 5.1. Release branch
 
-Tag the tip of the branch, with a tag-name based on the version number, like so: `vX.Y.Z`.
+Tag the tip of the branch, with a tag-name based on the version number, like so: `vX.Y.Z`. Include any release-candidate information in the tag name. So, the tag for the first release candidate for the 1.2 release-branch, should be called `v1.2-rc1`.
 
 Push out the resulting branch and tag to the upstream repo, and mark the branch as "protected" on GitHub.
 
