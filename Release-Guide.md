@@ -50,7 +50,8 @@ Use the following settings:
 * Check `Protect this branch`
   - Check `Require pull request reviews before merging`
   - Check `Require status checks to pass before merging`
-    * Check `continuous-integration/teamcity`
+    * Check `continuous-integration/appveyor/pr`
+    * Check `continuous-integration/travis-ci`
   - Check `Restrict who can push to this branch`
 
 The result should look something like this:
