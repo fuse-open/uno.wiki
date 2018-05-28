@@ -29,7 +29,7 @@ To update the version number, simply edit the VERSION.txt-file. For example, you
 Building Uno's NuPkg and UPK packages are a matter of doing:
 
 ```sh
-nuget restore uno-win32.sln # or uno-macos.sln if you're on macOS...
+nuget restore uno.sln # ...or uno-win32.sln / uno-macos.sln if you're on release-1.9...
 bash scripts/build.sh
 bash scripts/pack.sh
 ```
