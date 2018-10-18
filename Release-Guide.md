@@ -29,9 +29,7 @@ To update the version number, simply edit the VERSION.txt-file. For example, you
 Building Uno's NuPkg and UPK packages are a matter of doing:
 
 ```sh
-nuget restore uno.sln # ...or uno-win32.sln / uno-macos.sln if you're on release-1.9...
-bash scripts/build.sh
-bash scripts/pack.sh
+bash -l scripts/pack.sh
 ```
 
 ## 5. Publish the result
@@ -79,7 +77,7 @@ for f in upload/*.nupkg; do nuget push -Source https://www.myget.org/F/fuse/api/
 Uno itself has the ability to upload its pacakges to myget.org.
 
 ```sh
-prebuilt/uno push upload/*.upk --server https://www.myget.org/F/fuse/api/v2/package --key $KEY --out uno.packages
+bin/uno push upload/*.upk --server https://www.myget.org/F/fuse/api/v2/package --key $KEY --out uno.packages
 ```
 
 This produces an uno.packages-file, that should be uploaded to GitHub releases page for the release-tag.
